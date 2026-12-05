@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "tape",
+  "name": "Tape",
+  "description": "Printed tape labels with a narrow leader stripe.",
+  "author": "G1NYU",
+  "style": "tape",
+  "colors": {
+    "codec": {
+      "accent": "#a4cfeb",
+      "dark": "#20303b",
+      "light": "#dbe8f0",
+      "ink": "#183f59"
+    },
+    "lossless": {
+      "accent": "#9bdbc2",
+      "dark": "#20392f",
+      "light": "#d6e9de",
+      "ink": "#28523e"
+    },
+    "resolution": {
+      "accent": "#e4c47d",
+      "dark": "#3b3321",
+      "light": "#f4e3ba",
+      "ink": "#795019"
+    },
+    "dolby": {
+      "accent": "#d4b8e4",
+      "dark": "#372b42",
+      "light": "#e9ddf2",
+      "ink": "#623876"
+    },
+    "dts": {
+      "accent": "#edb282",
+      "dark": "#402e24",
+      "light": "#f2dac8",
+      "ink": "#804624"
+    },
+    "detail": {
+      "accent": "#c5ccce",
+      "dark": "#2c3034",
+      "light": "#e4e6e5",
+      "ink": "#424847"
+    }
+  }
+}
