@@ -1,0 +1,128 @@
+{
+  "name": "TSUGI Original",
+  "status": "reference-only",
+  "sourceVersion": "v0.1.9",
+  "sourceCommit": "29cc53e948c06fa7fcd1ea0217f76bee06f828c1",
+  "labels": [
+    {
+      "label": "FLAC",
+      "mark": "marks/lossless.svg",
+      "kind": "codec",
+      "tone": "lossless"
+    },
+    {
+      "label": "ALAC",
+      "mark": "marks/lossless.svg",
+      "kind": "codec",
+      "tone": "lossless"
+    },
+    {
+      "label": "PCM",
+      "mark": "marks/samples.svg",
+      "kind": "codec",
+      "tone": "lossless"
+    },
+    {
+      "label": "WAV",
+      "mark": "marks/samples.svg",
+      "kind": "codec",
+      "tone": "lossless"
+    },
+    {
+      "label": "AIFF",
+      "mark": "marks/samples.svg",
+      "kind": "codec",
+      "tone": "lossless"
+    },
+    {
+      "label": "DSD",
+      "mark": "marks/lossless.svg",
+      "kind": "codec",
+      "tone": "lossless"
+    },
+    {
+      "label": "AAC",
+      "mark": "marks/aac.svg",
+      "kind": "codec",
+      "tone": "codec"
+    },
+    {
+      "label": "Opus",
+      "mark": "marks/opus.svg",
+      "kind": "codec",
+      "tone": "codec"
+    },
+    {
+      "label": "MP3",
+      "mark": "marks/codec.svg",
+      "kind": "codec",
+      "tone": "codec"
+    },
+    {
+      "label": "Vorbis",
+      "mark": "marks/codec.svg",
+      "kind": "codec",
+      "tone": "codec"
+    },
+    {
+      "label": "DTS",
+      "mark": "marks/dts.svg",
+      "kind": "codec",
+      "tone": "dts"
+    },
+    {
+      "label": "Dolby Digital",
+      "mark": "marks/dolby.svg",
+      "kind": "codec",
+      "tone": "dolby"
+    },
+    {
+      "label": "Dolby Digital Plus",
+      "mark": "marks/dolby.svg",
+      "kind": "codec",
+      "tone": "dolby"
+    },
+    {
+      "label": "Dolby TrueHD",
+      "mark": "marks/dolby.svg",
+      "kind": "codec",
+      "tone": "dolby"
+    },
+    {
+      "label": "Dolby Atmos",
+      "mark": "marks/dolby.svg",
+      "kind": "quality",
+      "tone": "dolby"
+    },
+    {
+      "label": "Lossless",
+      "mark": "marks/lossless.svg",
+      "kind": "quality",
+      "tone": "lossless"
+    },
+    {
+      "label": "Hi-Res",
+      "mark": "marks/hi-res.svg",
+      "kind": "quality",
+      "tone": "resolution"
+    }
+  ],
+  "detail": {
+    "description": "Dynamic text supplied by TSUGI. The pack does not infer audio facts.",
+    "labels": [
+      "16-bit",
+      "24-bit",
+      "32-bit",
+      "<sample rate> kHz",
+      "<bitrate> kbps",
+      "Mono",
+      "Stereo",
+      "<channels> ch"
+    ]
+  },
+  "provenance": [
+    "decoder",
+    "provider"
+  ],
+  "providerDisclaimer": "Provider-reported"
+}

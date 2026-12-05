@@ -1,0 +1,22 @@
+/* Shared badge row; layout-specific alignment only, never different format claims. */
+.oto-audio-badges {display:flex;flex-wrap:wrap;justify-content:flex-start;align-items:center;gap:6px 8px;margin-block-start:20px;min-width:0;max-width:100%;font-family:var(--tsugi-font);}
+@media(max-width:620px),(max-height:760px) {
+  .oto-audio-badges {margin-block-start:12px;gap:4px 6px;}
+}
+.oto-lyrics-track .oto-audio-badges,.oto-gallery-source .oto-audio-badges {justify-content:center;}
+.oto-reference-quality .oto-audio-badges {margin:0;}
+.oto-reference-quality:has(>.oto-audio-badges) {max-width:100%;}
+.oto-audio-badges > span {max-width:100%;padding:2px 6px;border:1px solid var(--tsugi-line);border-radius:4px;color:var(--tsugi-muted);font-size:11px;line-height:1.4;overflow-wrap:anywhere;font-variant-numeric:tabular-nums;}
+.oto-audio-badges > :is([data-kind='codec'],[data-kind='quality']) {
+  --badge-hue:#76bfe9;display:inline-flex;align-items:center;gap:4px;padding:3px 8px;border-radius:20px;
+  color:color-mix(in srgb,var(--tsugi-ink) 78%,var(--badge-hue));font-weight:500;
+  background:color-mix(in srgb,var(--badge-hue) 8%,transparent);border-color:color-mix(in srgb,var(--badge-hue) 40%,var(--tsugi-line));
+}
+.oto-audio-badges > [data-tone='dolby'] {--badge-hue:#c899d8;}
+.oto-audio-badges > [data-tone='dts'] {--badge-hue:#e5a56d;}
+.oto-audio-badges > [data-tone='resolution'] {--badge-hue:#dcb75d;}
+.oto-audio-badges > [data-tone='lossless'] {--badge-hue:#82cda3;}
+.oto-audio-badges svg {width:14px;height:14px;flex:none;color:color-mix(in srgb,var(--tsugi-ink) 45%,var(--badge-hue));}
+.oto-audio-badges > [data-kind='detail'] {border:0;padding:2px 3px;}
+.oto-audio-badges > .oto-audio-source {border:0;background:transparent;font-weight:400;}
+.oto-audio-badges > .oto-audio-origin {border:0;flex-basis:100%;font-size:10px;padding:0;}

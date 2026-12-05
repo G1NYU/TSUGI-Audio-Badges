@@ -1,0 +1,11 @@
+  const audioBadges = (
+    <div className="oto-audio-badges" data-ui={pane === 'lyrics' ? 'lyric-audio-badges' : 'audio-badges'} data-audio-badges="true">
+      {p.sourceName && <span className="oto-audio-source">{p.sourceName}</span>}
+      {p.audioBadges?.length ? <>
+        {p.audioBadges.map(badge => <span key={badge.label} data-kind={badge.kind} data-origin={badge.origin} data-tone={audioBadgeTone(badge.label)}>
+          {badge.kind !== 'detail' && <AudioBadgeMark label={badge.label} />}{badge.label}
+        </span>)}
+        {p.audioBadges.some(badge => badge.origin === 'provider') && <span className="oto-audio-origin"><Trans>Provider-reported</Trans></span>}
+      </> : p.quality && p.quality !== p.sourceName && <span>{p.quality}</span>}
+    </div>
+  );
