@@ -23,7 +23,7 @@
         "accent": "#e4c47d",
         "dark": "#3b3321",
         "light": "#f4e3ba",
-        "ink": "#795019"
+        "ink": "#704815"
       },
       "dolby": {
         "accent": "#d4b8e4",
@@ -35,7 +35,7 @@
         "accent": "#edb282",
         "dark": "#402e24",
         "light": "#f2dac8",
-        "ink": "#804624"
+        "ink": "#713c1e"
       },
       "detail": {
         "accent": "#c5ccce",
@@ -69,7 +69,7 @@
         "accent": "#e4c47d",
         "dark": "#3b3321",
         "light": "#f4e3ba",
-        "ink": "#795019"
+        "ink": "#704815"
       },
       "dolby": {
         "accent": "#d4b8e4",
@@ -81,7 +81,7 @@
         "accent": "#edb282",
         "dark": "#402e24",
         "light": "#f2dac8",
-        "ink": "#804624"
+        "ink": "#713c1e"
       },
       "detail": {
         "accent": "#c5ccce",
@@ -115,7 +115,7 @@
         "accent": "#e4c47d",
         "dark": "#3b3321",
         "light": "#f4e3ba",
-        "ink": "#795019"
+        "ink": "#704815"
       },
       "dolby": {
         "accent": "#d4b8e4",
@@ -127,7 +127,7 @@
         "accent": "#edb282",
         "dark": "#402e24",
         "light": "#f2dac8",
-        "ink": "#804624"
+        "ink": "#713c1e"
       },
       "detail": {
         "accent": "#c5ccce",
@@ -161,7 +161,7 @@
         "accent": "#e4c47d",
         "dark": "#3b3321",
         "light": "#f4e3ba",
-        "ink": "#795019"
+        "ink": "#704815"
       },
       "dolby": {
         "accent": "#d4b8e4",
@@ -173,7 +173,7 @@
         "accent": "#edb282",
         "dark": "#402e24",
         "light": "#f2dac8",
-        "ink": "#804624"
+        "ink": "#713c1e"
       },
       "detail": {
         "accent": "#c5ccce",
@@ -192,38 +192,38 @@
     "style": "vfd",
     "colors": {
       "codec": {
-        "accent": "#a4cfeb",
-        "dark": "#20303b",
+        "accent": "#9ae3b6",
+        "dark": "#172b23",
         "light": "#dbe8f0",
         "ink": "#183f59"
       },
       "lossless": {
-        "accent": "#9bdbc2",
-        "dark": "#20392f",
+        "accent": "#9ae3b6",
+        "dark": "#172b23",
         "light": "#d6e9de",
         "ink": "#28523e"
       },
       "resolution": {
-        "accent": "#e4c47d",
-        "dark": "#3b3321",
+        "accent": "#e5ca82",
+        "dark": "#2c2a1b",
         "light": "#f4e3ba",
-        "ink": "#795019"
+        "ink": "#704815"
       },
       "dolby": {
-        "accent": "#d4b8e4",
-        "dark": "#372b42",
+        "accent": "#bbdacf",
+        "dark": "#172b23",
         "light": "#e9ddf2",
         "ink": "#623876"
       },
       "dts": {
-        "accent": "#edb282",
-        "dark": "#402e24",
+        "accent": "#bbdacf",
+        "dark": "#172b23",
         "light": "#f2dac8",
-        "ink": "#804624"
+        "ink": "#713c1e"
       },
       "detail": {
-        "accent": "#c5ccce",
-        "dark": "#2c3034",
+        "accent": "#a6c0b1",
+        "dark": "#172b23",
         "light": "#e4e6e5",
         "ink": "#424847"
       }
@@ -253,7 +253,7 @@
         "accent": "#e4c47d",
         "dark": "#3b3321",
         "light": "#f4e3ba",
-        "ink": "#795019"
+        "ink": "#704815"
       },
       "dolby": {
         "accent": "#d4b8e4",
@@ -265,7 +265,7 @@
         "accent": "#edb282",
         "dark": "#402e24",
         "light": "#f2dac8",
-        "ink": "#804624"
+        "ink": "#713c1e"
       },
       "detail": {
         "accent": "#c5ccce",
@@ -299,7 +299,7 @@
         "accent": "#e4c47d",
         "dark": "#3b3321",
         "light": "#f4e3ba",
-        "ink": "#795019"
+        "ink": "#704815"
       },
       "dolby": {
         "accent": "#d4b8e4",
@@ -311,7 +311,7 @@
         "accent": "#edb282",
         "dark": "#402e24",
         "light": "#f2dac8",
-        "ink": "#804624"
+        "ink": "#713c1e"
       },
       "detail": {
         "accent": "#c5ccce",
@@ -345,7 +345,7 @@
         "accent": "#e4c47d",
         "dark": "#3b3321",
         "light": "#f4e3ba",
-        "ink": "#795019"
+        "ink": "#704815"
       },
       "dolby": {
         "accent": "#d4b8e4",
@@ -357,7 +357,7 @@
         "accent": "#edb282",
         "dark": "#402e24",
         "light": "#f2dac8",
-        "ink": "#804624"
+        "ink": "#713c1e"
       },
       "detail": {
         "accent": "#c5ccce",
@@ -391,7 +391,7 @@
         "accent": "#e4c47d",
         "dark": "#3b3321",
         "light": "#f4e3ba",
-        "ink": "#795019"
+        "ink": "#704815"
       },
       "dolby": {
         "accent": "#d4b8e4",
@@ -403,7 +403,7 @@
         "accent": "#edb282",
         "dark": "#402e24",
         "light": "#f2dac8",
-        "ink": "#804624"
+        "ink": "#713c1e"
       },
       "detail": {
         "accent": "#c5ccce",
@@ -437,7 +437,7 @@
         "accent": "#e4c47d",
         "dark": "#3b3321",
         "light": "#f4e3ba",
-        "ink": "#795019"
+        "ink": "#704815"
       },
       "dolby": {
         "accent": "#d4b8e4",
@@ -449,7 +449,7 @@
         "accent": "#edb282",
         "dark": "#402e24",
         "light": "#f2dac8",
-        "ink": "#804624"
+        "ink": "#713c1e"
       },
       "detail": {
         "accent": "#c5ccce",
